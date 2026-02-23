@@ -3,7 +3,7 @@
   "rows_processed": 9996,
   "metric": "signal_rate",
   "value": 0.4991,
-  "latency_ms": 60,
+  "latency_ms": 32,
   "seed": 42,
   "status": "success"
 }
